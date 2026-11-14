@@ -5,6 +5,9 @@ artifacts:
   agentic-access/amazon-elastic-transcoder-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-elastic-transcoder-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   arazzo/amazon-elastic-transcoder-cancel-submitted-jobs-by-status-workflow.yml:
     method: derived
     evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
@@ -27,6 +30,12 @@ artifacts:
     method: derived
     evidence: declared in the artifact
   capabilities/amazon-elastic-transcoder-capability-edges.yml:
+    method: unknown
+    evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
     method: unknown
     evidence: no authorship recorded
   collections/amazon-elastic-transcoder-jobs-api.opencollection.json:
@@ -71,6 +80,9 @@ artifacts:
   collections/amazon-elastic-transcoder.postman_collection.json:
     method: derived
     evidence: openapi/amazon-elastic-transcoder
+  compliance/amazon-elastic-transcoder-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
   examples/amazon-elastic-transcoder-access-control-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -1628,7 +1640,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -1691,6 +1703,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   openapi/_original/amazon-elastic-transcoder-openapi.yml:
     method: harvested
     evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
@@ -1737,6 +1752,9 @@ artifacts:
   postman/amazon-elastic-transcoder.postman_collection.json:
     method: derived
     evidence: openapi/amazon-elastic-transcoder
+  privacy/amazon-elastic-transcoder-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/amazon-elastic-transcoder-rate-limits.yml:
     method: generated
     evidence: declared in the artifact
@@ -1757,6 +1775,9 @@ artifacts:
     evidence: declared in the artifact
   sla/amazon-elastic-transcoder-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/amazon-elastic-transcoder-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
   vocabulary/amazon-elastic-transcoder-vocabulary.yaml:
     method: unknown

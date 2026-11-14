@@ -30,7 +30,7 @@ accessModel:
   - plans
   - authentication
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
 url: https://aws.amazon.com/elastictranscoder/
@@ -74,10 +74,6 @@ apis:
   - type: FAQ
     url: https://aws.amazon.com/elastictranscoder/faqs/
   - type: JSONSchema
-    url: json-schema/amazon-elastic-transcoder-access-control-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-transcoder-access-controls-schema.json
-  - type: JSONSchema
     url: json-schema/amazon-elastic-transcoder-access-denied-exception-schema.json
   - type: JSONLD
     url: json-ld/amazon-elastic-transcoder-context.jsonld
@@ -102,10 +98,6 @@ apis:
   - type: FAQ
     url: https://aws.amazon.com/elastictranscoder/faqs/
   - type: JSONSchema
-    url: json-schema/amazon-elastic-transcoder-access-control-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-transcoder-access-controls-schema.json
-  - type: JSONSchema
     url: json-schema/amazon-elastic-transcoder-access-denied-exception-schema.json
   - type: JSONLD
     url: json-ld/amazon-elastic-transcoder-context.jsonld
@@ -129,10 +121,6 @@ apis:
     url: https://aws.amazon.com/elastictranscoder/pricing/
   - type: FAQ
     url: https://aws.amazon.com/elastictranscoder/faqs/
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-transcoder-access-control-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-transcoder-access-controls-schema.json
   - type: JSONSchema
     url: json-schema/amazon-elastic-transcoder-access-denied-exception-schema.json
   - type: JSONLD
@@ -186,10 +174,6 @@ apis:
   - type: FAQ
     url: https://aws.amazon.com/elastictranscoder/faqs/
   - type: JSONSchema
-    url: json-schema/amazon-elastic-transcoder-access-control-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-transcoder-access-controls-schema.json
-  - type: JSONSchema
     url: json-schema/amazon-elastic-transcoder-access-denied-exception-schema.json
   - type: JSONLD
     url: json-ld/amazon-elastic-transcoder-context.jsonld
@@ -213,10 +197,6 @@ apis:
     url: https://aws.amazon.com/elastictranscoder/pricing/
   - type: FAQ
     url: https://aws.amazon.com/elastictranscoder/faqs/
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-transcoder-access-control-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-elastic-transcoder-access-controls-schema.json
   - type: JSONSchema
     url: json-schema/amazon-elastic-transcoder-access-denied-exception-schema.json
   - type: JSONLD
@@ -339,6 +319,14 @@ common:
     description: Trigger transcoding workflows from Lambda functions
 - type: Integrations
   url: https://aws.amazon.com/marketplace
+- type: UsageTerms
+  url: terms/amazon-elastic-transcoder-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/amazon-elastic-transcoder-privacy-policy.yml
+- type: Attestations
+  url: compliance/amazon-elastic-transcoder-compliance.yml
+- type: AIPreferences
+  url: ai-preferences/amazon-elastic-transcoder-ai-preferences.yml
 integrations:
 - name: Sign in
 - name: Agent Mode
