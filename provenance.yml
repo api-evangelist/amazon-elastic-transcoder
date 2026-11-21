@@ -1773,9 +1773,6 @@ artifacts:
   security/amazon-elastic-transcoder-vulnerability-disclosure.yml:
     method: searched
     evidence: declared in the artifact
-  sla/amazon-elastic-transcoder-sla.yml:
-    method: generated
-    evidence: declared in the artifact
   terms/amazon-elastic-transcoder-terms-of-service.yml:
     method: harvested
     evidence: declared in the artifact
